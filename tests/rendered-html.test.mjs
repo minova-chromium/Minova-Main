@@ -21,9 +21,11 @@ test("renders the Minova project hub", async () => {
   assert.match(html, /Where do you want to go/);
   assert.match(html, /application\/ld\+json/);
   assert.match(html, /rel="canonical" href="https:\/\/project-minova\.com\/?"/);
-  for (const domain of ["chromium", "cinema", "maugainz", "cloud"]) {
+  for (const domain of ["chromium", "cinema", "maugainz", "cloud", "game"]) {
     assert.ok(html.includes(`href="https://${domain}.project-minova.com/"`));
   }
+  assert.match(html, /Open Minova Games/);
+  assert.match(html, /Five experiences/);
   assert.match(html, /Invitation only/);
   assert.match(html, /Development paused/);
   assert.match(html, /href="\/brand\.html"/);

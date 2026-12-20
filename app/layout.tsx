@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://project-minova.com/"),
   title: "Minova | Shape your own path",
   description:
-    "Choose your Minova experience: Chromium, Cinema, MauGainZ, or your private Minova Cloud.",
+    "Explore Minova Chromium, Minova Cinema, MauGainZ, Minova Cloud and Minova Games.",
   icons: {
     icon: "/favicon.svg",
     shortcut: "/favicon.svg",
